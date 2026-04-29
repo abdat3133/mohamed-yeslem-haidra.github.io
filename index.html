@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>محمد يسلم حيدره – الشيخ سيدي محمد</title>
+  <meta name="description"
+    content="صفحة السيرة الذاتية للدكتور محمد يسلم حيدره الشيخ سيدي محمد، أستاذ محاضر وباحث في علوم اللغة العربية والدراسات القرآنية." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;600;700&display=swap"
+    rel="stylesheet" />
+  <style>
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --gold: #8B6914;
+      --gold-light: #c4a04a;
+      --gold-muted: #d4b896;
+      --cream: #f9f6f1;
+      --cream-dark: #f0ebe2;
+      --text-dark: #2c2410;
+      --text-body: #3d3020;
+      --dark-footer: #2d2820;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Cairo', 'Amiri', serif;
+      background-color: var(--cream);
+      color: var(--text-body);
+      direction: rtl;
+      line-height: 1.9;
+    }
+
+    /* ── WRAPPER ── */
+    .page-wrapper {
+      max-width: 780px;
+      margin: 0 auto;
+      background: #fff;
+      box-shadow: 0 0 60px rgba(0, 0, 0, 0.10);
+      min-height: 100vh;
+    }
+
+    /* ── HEADER ── */
+    .hero {
+      background: #fff;
+      text-align: center;
+      padding: 48px 40px 20px;
+      border-bottom: 1px solid var(--cream-dark);
+    }
+
+    .hero h1 {
+      font-family: 'Amiri', serif;
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--text-dark);
+      letter-spacing: 0.02em;
+      margin-bottom: 4px;
+    }
+
+    .hero h2 {
+      font-family: 'Amiri', serif;
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--text-dark);
+      margin-bottom: 28px;
+    }
+
+    /* badges */
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .badge {
+      border: 1.5px solid var(--gold-light);
+      color: var(--gold);
+      border-radius: 50px;
+      padding: 6px 18px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      background: transparent;
+      transition: background 0.2s, color 0.2s;
+      white-space: nowrap;
+    }
+
+    .badge:hover {
+      background: var(--gold-light);
+      color: #fff;
+    }
+
+    /* ornament */
+    .ornament {
+      font-size: 1.6rem;
+      color: var(--gold);
+      display: block;
+      margin: 20px 0 10px;
+      user-select: none;
+    }
+
+    /* ── DIVIDER ── */
+    .divider-bar {
+      height: 3px;
+      background: linear-gradient(to left, transparent, var(--gold-muted), transparent);
+    }
+
+    /* ── BIO INTRO (image + text) ── */
+    .bio-intro {
+      display: flex;
+      flex-direction: row;
+      gap: 28px;
+      align-items: flex-start;
+      padding: 36px 40px 28px;
+      border-bottom: 1px solid var(--cream-dark);
+    }
+
+    .bio-photo {
+      flex-shrink: 0;
+      width: 180px;
+      height: 210px;
+      border: 2px solid var(--gold-muted);
+      border-radius: 8px;
+      overflow: hidden;
+      background: var(--cream-dark);
+    }
+
+    .bio-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+      display: block;
+    }
+
+    .bio-text {
+      flex: 1;
+      font-size: 0.97rem;
+      text-align: justify;
+      color: var(--text-body);
+      padding-top: 4px;
+    }
+
+    /* ── CONTENT PARAGRAPHS ── */
+    .content {
+      padding: 24px 40px 40px;
+    }
+
+    .content p {
+      font-size: 0.97rem;
+      text-align: justify;
+      margin-bottom: 22px;
+      color: var(--text-body);
+    }
+
+    .content p:last-child {
+      margin-bottom: 0;
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      background: var(--dark-footer);
+      padding: 32px 20px;
+      text-align: center;
+    }
+
+    .social-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      background: #4267B2;
+      color: #fff;
+      text-decoration: none;
+      transition: transform 0.2s, background 0.2s;
+    }
+
+    .social-link:hover {
+      transform: scale(1.12);
+      background: #5b7fd4;
+    }
+
+    .social-link svg {
+      width: 26px;
+      height: 26px;
+      fill: #fff;
+    }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 600px) {
+      .hero {
+        padding: 32px 20px 16px;
+      }
+
+      .hero h1 {
+        font-size: 1.5rem;
+      }
+
+      .hero h2 {
+        font-size: 1.15rem;
+      }
+
+      .badge {
+        font-size: 0.78rem;
+        padding: 5px 13px;
+      }
+
+      .bio-intro {
+        flex-direction: column;
+        padding: 24px 20px 20px;
+        align-items: center;
+      }
+
+      .bio-photo {
+        width: 160px;
+        height: 185px;
+      }
+
+      .content {
+        padding: 18px 20px 30px;
+      }
+
+      .content p {
+        font-size: 0.93rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="page-wrapper">
+
+    <!-- ══ HERO ══ -->
+    <header class="hero">
+      <h1>محمد يسلم حيدره</h1>
+      <h2>الشيخ سيدي محمد</h2>
+
+      <div class="badges">
+        <span class="badge">أستاذ محاضر وباحث في علوم اللغة العربية والدراسات القرآنية</span>
+        <span class="badge">خريج جامعة الأزهر الشريف</span>
+      </div>
+      <div class="badges">
+        <span class="badge">داعية ومشارك في العديد من البعثات العلمية والدعوية على المستوى الوطني والدولي</span>
+      </div>
+
+      <span class="ornament">&#9670;</span>
+    </header>
+
+    <div class="divider-bar"></div>
+
+    <!-- ══ BIO INTRO ══ -->
+    <section class="bio-intro">
+      <div class="bio-photo">
+        <img src="WhatsApp Image 2026-04-26 at 18.23.53.jpeg" alt="صورة الشيخ محمد يسلم حيدره" />
+      </div>
+
+      <p class="bio-text">
+        الدكتور محمد يسلم حيدره الشيخ سيدي محمد التاكليتي هو أستاذ محاضر وباحث متخصص في علوم اللغة العربية والدراسات
+        القرآنية، حاصل على درجة الدكتوراه من جامعة الأزهر الشريف. يتمتع بمسيرة علمية تجمع بين التكوين المحظري الأصيل
+        والتعليم الأكاديمي الجامعي الحديث.
+      </p>
+    </section>
+
+    <!-- ══ CONTENT PARAGRAPHS ══ -->
+    <main class="content">
+
+      <p>
+        بدأ مسيرته العلمية بحفظ القرآن الكريم ودراسة علومه في المحاظر الموريتانية، حيث نال عدة إجازات علمية، وتعمق في
+        علوم اللغة العربية، خاصة النحو والصرف، من خلال دراسة المتون العلمية المعتمدة مثل ألفية ابن مالك ولامية الأفعال.
+      </p>
+
+      <p>
+        حصل على شهادة المتريز في الأدب العربي بمرتبة مشرف من المعهد العالي للدراسات والبحوث الإسلامية في موريتانيا،
+        حيث عمل لاحقًا أستاذًا لمادة النحو. ثم التحق بكلية اللغة العربية بجامعة الأزهر الشريف بعد نجاحه في مسابقة علمية
+        مخصصة لخريجي المحاظر والمعاهد الإسلامية في غرب أفريقيا، وواصل مسيرته الأكاديمية حتى نال درجة الدكتوراه ورتبة
+        أستاذ محاضر.
+      </p>
+
+      <p>
+        شارك في العديد من البعثات العلمية والدعوية، وألقى محاضرات علمية في عدد من الجامعات والمؤسسات البحثية والدعوية في
+        مالي تيمبكتو جامعة سانكورى التاريخية، الجزائر جامعة قصدى مرباح ورقلة ، نيجيريا الجامعة الاسلامية فرع ( كانو )،
+        جنوب إفريقيا جامعة ( دار العلوم ) جوهانسبرغ، كينيا جامعة ( أم القرى) كاجيادو ، ناميبيا ( المركز الإسلامي)
+        ويندهوك ، مصر
+        بوتسوانا ( المجلس الإسلامي في بوتسوانا) جابورون ،بريطانيا جامعة كامبريدج - مقاطعة كامريدجشير ، زامبيا ( المجلس
+        الأعلى للشؤون الإسلامية في زامبيا )، وسلطنة بروناي.
+      </p>
+
+      <p>
+        يحمل عضوية عدد من المؤسسات العلمية، من بينها منظمة التعاون الإسلامي (فرع جنوب أفريقيا)، ومنظمة الدعوة الإسلامية
+        البريطانية، ومنظمة وكالة المسلمين في أفريقيا الجنوبية، وحركة الدعوة الإسلامية. ويُعد من الشخصيات العلمية التي
+        تجمع بين التواصل العلمي وخدمة المجتمع ونشر اللغة العربية وعلومها.
+      </p>
+
+    </main>
+
+    <!-- ══ FOOTER ══ -->
+    <footer>
+      <a href="https://www.facebook.com/share/1H9hbrzifX/?mibextid=wwXIfr" class="social-link" aria-label="Facebook"
+        id="facebook-link">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path
+            d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987H7.898V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z" />
+        </svg>
+      </a>
+    </footer>
+
+  </div><!-- /page-wrapper -->
+
+</body>
+
+</html>
